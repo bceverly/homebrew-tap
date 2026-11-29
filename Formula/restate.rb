@@ -9,8 +9,8 @@
 class Restate < Formula
   desc "Record what makes a machine different from a fresh install"
   homepage "https://github.com/bceverly/restate"
-  url "https://github.com/bceverly/restate/releases/download/v3.5.0.2/restate-3.5.0.2.tar.gz"
-  sha256 "2c314ab95995890509d821227ffc6fa1aa496710a74e3b0003d2ff5ec79b157d"
+  url "https://github.com/bceverly/restate/releases/download/v3.5.0.3/restate-3.5.0.3.tar.gz"
+  sha256 "a311a47d891babc02d01873c617269f634a2cf4c466e9dd347f732aafd836649"
   license "BSD-2-Clause"
 
   def install
