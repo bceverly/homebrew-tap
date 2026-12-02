@@ -43,8 +43,8 @@
 # evaluation before production deployment to Linux.
 
 cask "sysmanage" do
-  version "3.15.0.31"
-  sha256 "c0b6985825933e126d707e68f6d8b87250403a2f7dba52529d85eb745343ae09"
+  version "3.15.0.37"
+  sha256 "35b9343df57a5e4a95cab7e563a159365cbe3b40a783f1e23363a09c51378ea7"
 
   url "https://github.com/bceverly/sysmanage/releases/download/v#{version}/sysmanage-#{version}-macos.pkg"
   name "SysManage"
