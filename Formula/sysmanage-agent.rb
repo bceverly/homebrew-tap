@@ -41,10 +41,10 @@
 class SysmanageAgent < Formula
   desc "Cross-platform system management agent for SysManage"
   homepage "https://github.com/bceverly/sysmanage-agent"
-  url "https://github.com/bceverly/sysmanage-agent/archive/refs/tags/v3.16.1.73.tar.gz"
-  sha256 "120ad53974fff848a68f73722f80b26d2052b6407d41863501a664f6ff211604"
+  url "https://github.com/bceverly/sysmanage-agent/archive/refs/tags/v3.16.1.74.tar.gz"
+  sha256 "c3c6199bee45e6f1e4cbfbeff53a9d528cb96409b36148bd389d4c849d318de0"
   license "AGPL-3.0-or-later"
-  version "3.16.1.73"
+  version "3.16.1.74"
 
   depends_on "python@3.12"
 
