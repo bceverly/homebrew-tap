@@ -1,4 +1,4 @@
-# Copyright (c) 2024-2026 Bryan Everly
+# Copyright (c) 2024-2027 Bryan Everly
 # Licensed under the GNU Affero General Public License v3.0 (AGPL-3.0).
 # See the LICENSE file in the project root for the full terms.
 
@@ -41,10 +41,10 @@
 class SysmanageAgent < Formula
   desc "Cross-platform system management agent for SysManage"
   homepage "https://github.com/bceverly/sysmanage-agent"
-  url "https://github.com/bceverly/sysmanage-agent/archive/refs/tags/v3.16.1.74.tar.gz"
-  sha256 "c3c6199bee45e6f1e4cbfbeff53a9d528cb96409b36148bd389d4c849d318de0"
+  url "https://github.com/bceverly/sysmanage-agent/archive/refs/tags/v3.16.1.77.tar.gz"
+  sha256 "740d192160c5176e37c7546337d9523c401837ef88ad456e3e2385fd31a13631"
   license "AGPL-3.0-or-later"
-  version "3.16.1.74"
+  version "3.16.1.77"
 
   depends_on "python@3.12"
 
